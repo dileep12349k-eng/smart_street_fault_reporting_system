@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/smart_street_fault_reporting_system/',
     plugins: [
       react(),
       tailwindcss(),
